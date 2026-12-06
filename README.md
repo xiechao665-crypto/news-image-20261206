@@ -1,8 +1,8 @@
 # The World in One Day — Sunday 6 December 2026
 
-[![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
-[![rank](https://make.fun/badge/xiechao665-crypto/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
-[![reward](https://make.fun/badge/xiechao665-crypto/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/xiechao665-crypto/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/xiechao665-crypto/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 A one-day front page drawn entirely in code: **"The World in One Day — Sunday 6 December 2026"**, a single 1024×1024 PNG summing up the day's world news in 15 stories.
 
